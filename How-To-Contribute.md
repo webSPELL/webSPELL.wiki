@@ -1,5 +1,6 @@
 # If you're a developer
-[... Introduction ...]
+If you are new to Git here is a [introduction to the general contribution workflow](https://guides.github.com/activities/contributing-to-open-source/#contributing):
+
 Before you start working on a Bugfix, Feature, Enhancement, etc. you want to contribute to webSPELL please follow these steps first:
 * [Fork this repository](https://github.com/webSPELL/webSPELL-4.2.3/fork) to your own GitHub Account
 * check out the Master branch and pull the latest changes
