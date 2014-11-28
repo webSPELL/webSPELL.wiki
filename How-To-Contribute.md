@@ -15,10 +15,8 @@ Repeat this steps for every contribution you want to make. If you push more comm
 In order to increase the code quality we started adding some helpers to the repository. Your Code will need to pass certain tests - to see if they do you will need to 
 
 * install [Grunt](http://gruntjs.com/getting-started#installing-the-cli)
+  * Follow these steps [Working with an existing Grunt project](http://gruntjs.com/getting-started#working-with-an-existing-grunt-project). 
 * install [Composer](https://getcomposer.org/doc/00-intro.md)
+  * Install [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer#installation)
 
-once you have installed them follow these steps:
-
-* [Working with an existing Grunt project](http://gruntjs.com/getting-started#working-with-an-existing-grunt-project). 
-* Install [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer#installation)
-* Now you can run the Command `grunt codecheck` which will test the Code style and quality and will give you instructions how to improve/fix your Code. Only commit changes that pass all tests.
+Now you can run the Command `grunt codecheck` which will test the Code style and quality and will give you instructions how to improve/fix your Code. Only commit changes that pass all tests.
