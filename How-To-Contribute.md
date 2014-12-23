@@ -19,4 +19,4 @@ In order to increase the code quality we started adding some helpers to the repo
 * install [Composer](https://getcomposer.org/doc/00-intro.md)
   * Install [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer#installation)
 
-Now you can run the Command `grunt codecheck` which will test the Code style and quality and will give you instructions how to improve/fix your Code. Only commit changes that pass all tests.
+Now you can run the Command `grunt test` which will test the Code style and quality and will give you instructions how to improve/fix your Code. Only commit changes that pass all tests.
