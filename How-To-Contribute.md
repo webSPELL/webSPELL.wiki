@@ -17,6 +17,6 @@ In order to increase the code quality we started adding some helpers to the repo
 * install [Grunt](http://gruntjs.com/getting-started#installing-the-cli)
   * Follow these steps [Working with an existing Grunt project](http://gruntjs.com/getting-started#working-with-an-existing-grunt-project). 
 * install [Composer](https://getcomposer.org/doc/00-intro.md)
-  * Install [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer#installation)
+  * Install [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer#installation) or run `php composer.phar install`
 
 Now you can run the Command `grunt test` which will test the Code style and quality and will give you instructions how to improve/fix your Code. Only commit changes that pass all tests.
