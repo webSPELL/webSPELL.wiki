@@ -1,4 +1,12 @@
 # If you're a developer
+## Dependencies
+To get a clean development system you need some tools:
+* install npm and composer
+* run `npm install`
+* run `sudo npm install -g bower`
+* run `bower install`
+* run `composer install`
+
 ## Working with git
 If you are new to Git here is a [introduction to the general contribution workflow](https://guides.github.com/activities/contributing-to-open-source/#contributing).
 
