@@ -1,3 +1,3 @@
-Welcome to the webSPELL-4.2.3 wiki!
+Welcome to the webSPELL wiki!
 
-* [How to contribute](https://github.com/webSPELL/webSPELL-4.2.3/wiki/How-To-Contribute)
+* [How to contribute](https://github.com/webSPELL/webSPELL/wiki/How-To-Contribute)
